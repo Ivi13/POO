@@ -1,0 +1,11 @@
+CREATE DATABASE centro CHARACTER SET utf8mb4;
+
+USE centro;
+
+CREATE TABLE alumnos (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nombre VARCHAR(80) NOT NULL,
+  email VARCHAR(120),
+  edad INT NOT NULL,
+  fecha_creacion DATETIME NOT NULL
+);
